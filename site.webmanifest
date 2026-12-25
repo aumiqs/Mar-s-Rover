@@ -1,0 +1,12 @@
+{
+  "name": "ER-6 Terrain Explorer",
+  "short_name": "ER-6 Rover",
+  "description": "Interactive Mars rover simulator with autonomous driving, terrain navigation, and real NASA rover audio.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ebe5d4",
+  "theme_color": "#ebe5d4",
+  "icons": [
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
