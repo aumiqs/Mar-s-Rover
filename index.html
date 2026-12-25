@@ -367,8 +367,8 @@
     <div id="grain" aria-hidden="true"></div>
 
   <style id="mobile-controls-style">
-    #mobile-controls{display:none;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));pointer-events:none;font-family:IBM Plex Mono,ui-monospace,monospace;opacity:0;transform:translateY(10px);transition:opacity .35s ease,transform .35s ease}
-    body.rover-ready #mobile-controls{opacity:1;transform:translateY(0)}
+    #mobile-controls{display:none;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));pointer-events:none;font-family:IBM Plex Mono,ui-monospace,monospace;opacity:1;transform:translateY(0);transition:opacity .35s ease,transform .35s ease}
+    #loader:not(.done) ~ #mobile-controls{opacity:0;transform:translateY(10px)}
     .sound-btn{appearance:none;border:1px solid #2a2b292a;background:rgba(255,253,245,.35);color:#5a584f;width:30px;height:30px;min-width:30px !important;min-height:30px !important;padding:0 !important;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;cursor:pointer;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);transition:all .2s ease;vertical-align:middle}
     .sound-btn:hover{color:#2a2b29;border-color:#2a2b2945;background:rgba(255,253,245,.6)}
     .sound-btn svg{display:block}
